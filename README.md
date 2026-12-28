@@ -1,15 +1,25 @@
- # GitHub Practice
+# Практика GitHub
 
-My first repository for learning Git and GitHub.
+Добро пожаловать в мой учебный репозиторий!
 
-## About
+Здесь я изучаю Git и GitHub, экспериментирую с инструментами платформы и учусь работать с исходным кодом.
 
-This repository is my practice space.
-Here I learn how to use GitHub and manage projects.
+## Цели проекта
 
-## What I am learning
+- Научиться пользоваться GitHub.
+- Освоить основы Git.
+- Научиться публиковать собственные проекты.
+- Разобраться в системе контроля версий.
 
-- Repositories
-- README files
-- Git commits
-- Branches
+## Что я изучаю
+
+- Репозитории и их структура.
+- README и Markdown.
+- Коммиты и история изменений.
+- Ветки (Branches).
+- Загрузка и скачивание исходного кода.
+
+## О проекте
+
+Это учебный репозиторий.
+Он будет постепенно дополняться по мере изучения Git и GitHub.
